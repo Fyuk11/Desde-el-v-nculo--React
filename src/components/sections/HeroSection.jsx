@@ -35,15 +35,15 @@ export default function HeroSection() {
 
             {/* Titular Principal */}
             <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-normal leading-[1.08] text-brand-dark mb-8">
-              Tu perro no necesita ser dominado.{' '}
+              Tu perro no necesita que lo domines.{' '}
               <span className="italic font-normal text-brand-sage block mt-2">
-                Necesita ser comprendido.
+                Necesita que lo comprendas.
               </span>
             </h1>
 
             {/* Bajada del Titular */}
             <p className="text-base sm:text-lg text-brand-muted font-normal max-w-2xl leading-relaxed mb-10">
-              Transformamos la convivencia desde las bases neurobiológicas y emocionales. Sin violencia, sin sometimiento y respetando la naturaleza única de tu compañero.
+            Desde un enfoque sistémico, emocional y cognitivo, comprendemos cada conducta en sus dimensiones física, emocional, cognitiva y social. Así acompañamos el bienestar, la autonomía y una convivencia más respetuosa.
             </p>
 
             {/* Botones de CTA (Priorizando la exploración de programas) */}
