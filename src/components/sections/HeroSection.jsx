@@ -29,7 +29,7 @@ export default function HeroSection() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 border border-brand-border bg-brand-card/90 backdrop-blur-sm rounded-full mb-8 shadow-sm">
               <Sparkles className="w-3.5 h-3.5 text-brand-gold" />
               <span className="text-[11px] uppercase tracking-[0.2em] text-brand-sage font-semibold">
-                Educación Canina Sistémico-Emocional-Cognitivo
+              EDUCACIÓN CANINA DESDE EL VÍNCULO
               </span>
             </div>
 
