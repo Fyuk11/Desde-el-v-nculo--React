@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { 
   ShieldCheck, 
@@ -20,6 +20,17 @@ export default function ProductDetail() {
 
   // Buscar producto activo o fallback
   const product = products.find((item) => item.id === id) || products[0];
+
+  useEffect(() => {
+    const canonicalUrl = `https://desdeelvinculo.netlify.app/productos/${product?.id || id || ''}`;
+    let canonicalLink = document.querySelector('link[rel="canonical"]');
+    if (!canonicalLink) {
+      canonicalLink = document.createElement('link');
+      canonicalLink.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonicalLink);
+    }
+    canonicalLink.setAttribute('href', canonicalUrl);
+  }, [product?.id, id]);
 
   // Galería de imágenes
   const productImages = product?.gallery || [
